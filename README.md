@@ -39,3 +39,7 @@ Este template reaproveita o vault. A [especificação 2.0.0](Implementation-vaul
 ## Licença
 
 Este projeto está disponível sob a licença [MIT](LICENSE).
+
+---
+
+Se este projeto te ajuda, você pode apoiar com um café: [buymeacoffee.com/lucasleria](https://buymeacoffee.com/lucasleria)
